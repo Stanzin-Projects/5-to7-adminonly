@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.tmp/
+.cloud-attachments/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
